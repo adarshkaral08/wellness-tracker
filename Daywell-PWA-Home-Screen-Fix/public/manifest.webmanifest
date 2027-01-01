@@ -1,0 +1,14 @@
+{
+  "name": "Daywell — Wellness Tracker",
+  "short_name": "Daywell",
+  "description": "A calmer rhythm for your semester.",
+  "id": "/wellness-tracker/",
+  "start_url": "/wellness-tracker/",
+  "scope": "/wellness-tracker/",
+  "display": "standalone",
+  "background_color": "#101310",
+  "theme_color": "#101310",
+  "icons": [
+    { "src": "/wellness-tracker/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
